@@ -1,3 +1,4 @@
+![ㅍㅅㅌ](assets/original/30f5226f-530f-4e13-b7a9-429faf020041.gif)
 ## 🛒Go KarT: 창고형매장 자동결제 시스템
 
 >2023.05.29 ~ 2023.07.10 AI 빅프로젝트
@@ -5,6 +6,7 @@
 > **개인 담당 역할:** 정광근 · 팀장 및 Backend 개발
 
 -  창고형 매장에서 많은 물건을 결제할때 , 계산대에서 할애하는 시간을 줄이기 위해 고객이 직접 전체 물건을 카메라로 촬영하고 사진에서 보이는 상품을 AI 모델로 인식하고 인식한 상품들의 가격과 총액을 알려주고 고객이 바로 결제를 할 수 있는 프로세스를 제공하는 서비스입니다.
+![소개_13조](assets/original/788e79de-616a-4f00-9b92-6af92e553652.jpg)
 
 ## 목차
 
@@ -58,7 +60,105 @@ KT AIVLE School AI 수도권 4반 13조 (총 7명)
 
 ## 주요 서비스 화면
 -  실사용자들이 모바일에서도 사용하기 편리하도록 만들었습니다.
+<details><summary>메인 페이지
+</summary>
+
+![메인](assets/original/a59c233e-4bfe-438f-8b09-ce90ff5beea4.png)
+</details>
+
+<details><summary>로그인 페이지
+</summary>
+
+![로그인](assets/original/239870db-358b-4762-b7c0-c9b5bd853633.png)
+</details>
+
+<details><summary>회원가입 페이지
+</summary>
+
+![회원가입](assets/original/c93c293d-41fb-41ad-96c2-e9c415970a5f.png)
+</details>
+
+<details><summary>비밀번호 초기화 페이지
+</summary>
+
+![비밀번호 초기화](assets/original/09407625-623c-42f9-ad67-5d48b5939718.png)
+</details>
+
+<details><summary>비밀번호 재생성 페이지
+</summary>
+
+![새로운비밀번호](assets/original/8247bc07-d0dc-4d22-98d9-60e512cc4c20.png)
+</details>
+
+<details><summary>게시판 글쓰기 페이지
+</summary>
+
+![새글쓰기](assets/original/d64162e4-1997-4302-8222-88ad20da6760.png)
+</details>
+
+<details><summary>게시판 글목록 페이지
+</summary>
+
+![글목록](assets/original/2b5aad34-1d63-499b-9c3e-dbb13208a96a.png)
+</details>
+
+<details><summary>게시판 글세부 페이지
+</summary>
+
+![글자세히](assets/original/9c769b60-cb6d-4ca4-87c1-55f53e1aa628.png)
+</details>
+
+<details><summary>상품 인식 페이지
+</summary>
+
+![사진찍기](assets/original/91389132-99ea-444a-ad7a-f6d7ad80b257.jpg)
+![사진 찍기 확인](assets/original/0d5fae57-d6ab-463f-91a4-b30f10864311.jpg)
+</details>
+
+<details><summary>상품 인식 로딩 페이지
+</summary>
+
+![로딩](assets/original/c83c8ef0-86b1-4d28-b4ec-3e44588ac0d9.png)
+</details>
+
+<details><summary>상품 인식 결과 페이지
+</summary>
+
+![상품 인식 내역](assets/original/d1a0327d-11bb-491a-a287-18f8e9564e7f.png)
+</details>
+
+<details><summary>상품 인식 결제 완료 페이지
+</summary>
+
+![상품 인식 결제 완료](assets/original/6f69ef9f-ea6b-448a-bc21-6eb789090589.png)
+</details>
+
+<details><summary>상품 인식 결제 실패 페이지
+</summary>
+
+![상품 인식 결제 실패](assets/original/974faf3c-efe7-4c83-907e-7b27fb96dd75.png)
+</details>
+
+<details><summary>마이페이지
+</summary>
+
+![마이페이지](assets/original/4aa3d8ef-904f-430d-9d34-7a00a6322733.png)
+</details>
+
+<details><summary>마이페이지 결제 내역 페이지
+</summary>
+
+![마이페이지 결제 내역](assets/original/7d77452b-8d74-4e2d-90c4-e968bd4f9e25.png)
+</details>
+
+<details><summary>마이페이지 결제 내역 세부 페이지
+</summary>
+
+![마이페이지 결제 내역 세부](assets/original/ea417e81-5d85-483e-8787-a8b4c860081c.png)
+</details>
+
 ## Service Flow
+![flow_chart](assets/original/23bb7382-8d5b-47a8-adaa-229208615d3e.png)
 ## 주요 서비스 내용
 
 ### 회원관리
@@ -83,3 +183,25 @@ KT AIVLE School AI 수도권 4반 13조 (총 7명)
     - 상품 가격 / 무게 / 물건의 유형을 인식 
     - 예상무게와 실측무게가 비슷 할 경우 결제 
     -  기술: Object Detection(YOLOv5) / 상품 가격 저장(MySQL)  / 웹 서버(Django)
+
+## 추가 서비스 화면
+
+![처음](assets/original/fc813927-ba77-48b4-8b9f-0b717b564ed1.jpg)
+
+![찐 사진 찍기](assets/original/8e10fce0-dd3e-4074-84df-99788cdb0733.jpg)
+
+![상품인식](assets/original/c745a82d-d40b-4492-852d-8c209d210fe0.jpg)
+
+![상품인식 결과](assets/original/d6da19d2-6455-44e3-832a-d89c5bc19572.jpg)
+
+![결제 완료](assets/original/33ec064a-52a3-494b-b82f-7e6e9715c28d.jpg)
+
+![상품 인식 결제 실패](assets/original/974faf3c-efe7-4c83-907e-7b27fb96dd75.png)
+
+![마이페이지](assets/original/33bc245e-88de-4963-8dc3-8d8bbc8f9131.jpg)
+
+![마이페이지 결제 내역](assets/original/fd52bd27-6378-417d-ae82-dde0e0e6dd22.jpg)
+
+![마이페이지 결제 내역 세부](assets/original/4ff25b55-ffe9-42bc-a293-b741098c1dd3.jpg)
+
+[서비스 시연 영상 ▶](assets/original/13422934-5614-453f-a7ab-ef058afa84bb.mp4)
